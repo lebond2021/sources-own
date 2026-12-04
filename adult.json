@@ -3185,69 +3185,6 @@
   },
   {
     "bookSourceComment": "",
-    "bookSourceGroup": "镜像,付费直读",
-    "bookSourceName": "🎃PO18文学🎃#19·镜像",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://po18f.com",
-    "customOrder": 5179,
-    "enabled": true,
-    "enabledCookieJar": false,
-    "enabledExplore": true,
-    "exploreUrl": "[{'title':'排  行','url':'','style':{layout_flexGrow: 1,layout_flexBasisPercent:1}},\n{'title':'最近更新','url':'/top/weekwords/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'最近入库','url':'/top/postdate/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总点击','url':'/top/allvisit/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'月点击','url':'/top/monthvisit/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'周点击','url':'/top/weekvisit/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'日点击','url':'/top/dayvisit/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总推荐','url':'/top/allvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'月推荐','url':'/top/monthvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'周推荐','url':'/top/weekvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'日推荐','url':'/top/dayvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总月票','url':'/top/allvipvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总鲜花','url':'/top/allflower/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总鸡蛋','url':'/top/allegg/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'月勤更','url':'/top/monthwords/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'周勤更','url':'/top/weekwords/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'收藏榜','url':'/top/goodnum/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'编辑推荐','url':'/top/toptime/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'新书榜','url':'/top/newhot/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'分  类','url':'','style':{layout_flexGrow: 1,layout_flexBasisPercent:1}},\n{'title':'全  部','url':'/sort/0/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'玄幻武侠','url':'/sort/1/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'穿越重生','url':'/sort/2/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'架空历史','url':'/sort/3/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'现代都市','url':'/sort/4/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'言情精选','url':'/sort/5/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'网游竞技','url':'/sort/6/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'科幻悬疑','url':'/sort/7/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'综合精品','url':'/sort/8/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'耽美文','url':'/sort/9/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'全  本','url':'/quanben/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'','url':'','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}}]",
-    "lastUpdateTime": 0,
-    "respondTime": 3674,
-    "ruleBookInfo": {
-      "author": "class.red.0@text",
-      "coverUrl": "img@src",
-      "intro": "class.bookintro@text",
-      "kind": "",
-      "lastChapter": "class.book chapterlist@dd.0@text",
-      "name": "class.booktitle@text",
-      "tocUrl": "h2@tag.a.0@href",
-      "wordCount": ""
-    },
-    "ruleContent": {
-      "content": "class.readcontent@html",
-      "nextContentUrl": "text.下一页@href",
-      "replaceRegex": "##↑返回顶部↑"
-    },
-    "ruleExplore": {
-      "author": "class.author.0@text",
-      "bookList": "class.bookinfo",
-      "bookUrl": "class.bookinfo@tag.a@href",
-      "coverUrl": "tag.a.0@href##.*/book/(\\d+)(\\d{3})/##http://img.po18f.com/image/$1/$1$2/$1$2s.jpg",
-      "intro": "class.update@text##\\简介：",
-      "kind": "",
-      "lastChapter": "class.cat@text##\\更新到：",
-      "name": "class.bookname@text",
-      "wordCount": ""
-    },
-    "ruleSearch": {
-      "author": "class.author.0@text",
-      "bookList": "class.bookinfo",
-      "bookUrl": "class.bookinfo@tag.a@href",
-      "checkKeyWord": "",
-      "coverUrl": "tag.a.0@href##.*/book/(\\d+)(\\d{3})/##http://img.po18f.com/image/$1/$1$2/$1$2s.jpg",
-      "intro": "class.update@textNodes##\\简介：",
-      "kind": "tag.td.4@text",
-      "lastChapter": "class.cat@text##\\更新到：",
-      "name": "class.bookname@text",
-      "wordCount": ""
-    },
-    "ruleToc": {
-      "chapterList": "id.list-chapterAll@a",
-      "chapterName": "text",
-      "chapterUrl": "href",
-      "nextTocUrl": "text.下一页@href"
-    },
-    "searchUrl": "/modules/article/search.php,{\n'charset':'utf-8',\n'method':'POST',\n'body':'searchkey={{key}}'\n}",
-    "weight": 0,
-    "bookUrlPattern": "",
-    "header": "",
-    "loginUrl": ""
-  },
-  {
-    "bookSourceComment": "",
     "bookSourceGroup": "校验可用,镜像,付费直读",
     "bookSourceName": "👔 日居月诸·镜像",
     "bookSourceType": 0,

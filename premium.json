@@ -1192,64 +1192,6 @@
   },
   {
     "bookSourceComment": "",
-    "bookSourceGroup": "🔰 一般 🔰,付费直读",
-    "bookSourceName": "🔰800小说⑧",
-    "bookSourceType": 0,
-    "bookSourceUrl": "http://www.800book.net/",
-    "bookUrlPattern": "http://www.800book.net/\\d+/",
-    "customOrder": 1823,
-    "enabled": true,
-    "enabledCookieJar": true,
-    "enabledExplore": true,
-    "exploreUrl": "❀                       全 部 小 说                      ❀::\n玄幻奇幻::/shuku/0_1_0_{{page}}.html\n武侠仙侠::/shuku/0_2_0_{{page}}.html\n都市生活::/shuku/0_3_0_{{page}}.html\n历史军事::/shuku/0_4_0_{{page}}.html\n游戏竞技::/shuku/0_5_0_{{page}}.html\n科幻未来::/shuku/0_6_0_{{page}}.html\n恐怖悬疑::/shuku/0_7_0_{{page}}.html\n二次あ元::/shuku/0_8_0_{{page}}.html\n经典网文::/shuku/0_9_0_{{page}}.html\n古代言情::/shuku/0_10_0_{{page}}.html\n现代言情::/shuku/0_11_0_{{page}}.html\n幻想奇缘::/shuku/0_12_0_{{page}}.html\n青春校园::/shuku/0_13_0_{{page}}.html\n网络情缘::/shuku/0_14_0_{{page}}.html\n科幻空间::/shuku/0_15_0_{{page}}.html\n鬼怪灵异::/shuku/0_16_0_{{page}}.html\nN 次あ元::/shuku/0_17_0_{{page}}.html\n言情美文::/shuku/0_18_0_{{page}}.html\n\n❀                       排 行 榜 单                      ❀::\n总点击榜::/shuku/allvisit_0_0_{{page}}.html\n月点击榜::/shuku/monthvisit_0_0_{{page}}.html\n周点击榜::/shuku/weekvisit_0_0_{{page}}.html\n日点击榜::/shuku/dayvisit_0_0_{{page}}.html\n总推荐榜::/shuku/allvote_0_0_{{page}}.html\n月推荐榜::/shuku/monthvote_0_0_{{page}}.html\n周推荐榜::/shuku/weekvote_0_0_{{page}}.html\n日推荐榜::/shuku/dayvote_0_0_{{page}}.html\n总收藏榜::/shuku/goodnum_0_0_{{page}}.html\n总字数榜::/store/size_0_0_{{page}}.html\n最新入库::/shuku/postdate_0_0_{{page}}.html\n最近更新::/shuku/lastupdate_0_0_{{page}}.html\n新书榜单::/shuku/goodnew_0_0_{{page}}.html\n\n❀                       全 部 连 载                      ❀::\n玄幻奇幻::/shuku/0_1_1_{{page}}.html\n武侠仙侠::/shuku/0_2_1_{{page}}.html\n都市生活::/shuku/0_3_1_{{page}}.html\n历史军事::/shuku/0_4_1_{{page}}.html\n游戏竞技::/shuku/0_5_1_{{page}}.html\n科幻未来::/shuku/0_6_1_{{page}}.html\n恐怖悬疑::/shuku/0_7_1_{{page}}.html\n二次あ元::/shuku/0_8_1_{{page}}.html\n经典网文::/shuku/0_9_1_{{page}}.html\n古代言情::/shuku/0_10_1_{{page}}.html\n现代言情::/shuku/0_11_1_{{page}}.html\n幻想奇缘::/shuku/0_12_1_{{page}}.html\n青春校园::/shuku/0_13_1_{{page}}.html\n网络情缘::/shuku/0_14_1_{{page}}.html\n科幻空间::/shuku/0_15_1_{{page}}.html\n鬼怪灵异::/shuku/0_16_1_{{page}}.html\nN 次あ元::/shuku/0_17_1_{{page}}.html\n言情美文::/shuku/0_18_1_{{page}}.html\n\n❀                       全 部 完 结                      ❀::\n玄幻奇幻::/shuku/0_1_2_{{page}}.html\n武侠仙侠::/shuku/0_2_2_{{page}}.html\n都市生活::/shuku/0_3_2_{{page}}.html\n历史军事::/shuku/0_4_2_{{page}}.html\n游戏竞技::/shuku/0_5_2_{{page}}.html\n科幻未来::/shuku/0_6_2_{{page}}.html\n恐怖悬疑::/shuku/0_7_2_{{page}}.html\n二次あ元::/shuku/0_8_2_{{page}}.html\n经典网文::/shuku/0_9_2_{{page}}.html\n古代言情::/shuku/0_10_2_{{page}}.html\n现代言情::/shuku/0_11_2_{{page}}.html\n幻想奇缘::/shuku/0_12_2_{{page}}.html\n青春校园::/shuku/0_13_2_{{page}}.html\n网络情缘::/shuku/0_14_2_{{page}}.html\n科幻空间::/shuku/0_15_2_{{page}}.html\n鬼怪灵异::/shuku/0_16_2_{{page}}.html\nN 次あ元::/shuku/0_17_2_{{page}}.html\n言情美文::/shuku/0_18_2_{{page}}.html",
-    "header": "{\n\"Cookie\":\"Hm_lvt_7fcb840f05292022d7891ede141cc33d=1625028707\"\n}",
-    "lastUpdateTime": 1637326416086,
-    "loginUrl": "",
-    "respondTime": 65476,
-    "ruleBookInfo": {
-      "author": "id.info@tag.p.0@a@text",
-      "coverUrl": "id.fmimg@tag.img@src",
-      "intro": "id.intro@tag.p.0@text",
-      "kind": "id.info@tag.p.2@text##最后更新：",
-      "lastChapter": "id.info@tag.p.3@a@text##免费章节 |正文卷 |正文 |VIP章节 ",
-      "name": "id.info@h1@text##\\（.*|\\(.*|免费阅读|全文.*阅读|最新章节"
-    },
-    "ruleContent": {
-      "content": "@css:article.box_con@html",
-      "imageStyle": "full",
-      "nextContentUrl": "text.下一页@href"
-    },
-    "ruleExplore": {
-      "author": "tag.dd.1@text",
-      "bookList": "class.novelslist2@tag.dl",
-      "bookUrl": "tag.dd.0@tag.a.0@href",
-      "coverUrl": "tag.dt@tag.a@img@src",
-      "intro": "tag.dd.2@text",
-      "kind": "class.uptime@text",
-      "lastChapter": "tag.dd.3@tag.a@text",
-      "name": "tag.dd.0@tag.a.0@text"
-    },
-    "ruleSearch": {
-      "author": "class.book_other.0@tag.span.0@text",
-      "bookList": "@css:li",
-      "bookUrl": "@css:a@href",
-      "coverUrl": "tag.dt@tag.a@img@src",
-      "intro": "class.book_des@text",
-      "kind": "class.book_other.0@tag.span.2@text",
-      "lastChapter": "class.book_other.1@tag.a@text##免费章节 |正文卷 |正文 |VIP章节 ",
-      "name": "@css:a@text",
-      "wordCount": "class.book_other.0@tag.span.3@text"
-    },
-    "ruleToc": {
-      "chapterList": "@css:li a",
-      "chapterName": "text",
-      "chapterUrl": "href"
-    },
-    "searchUrl": "http://www.800book.net/search.html,{\r\n  \"method\": \"POST\",\r\n  \"body\": \"searchtype=all&searchkey={{key}}\"\n}",
-    "weight": 0
-  },
-  {
-    "bookSourceComment": "",
     "bookSourceGroup": "小说,付费直读",
     "bookSourceName": "年代小说",
     "bookSourceType": 0,
@@ -6218,64 +6160,6 @@
     "searchUrl": "/search.html,{\n  \"method\": \"POST\",\n  \"body\": \"searchkey={{key}}\"\n}",
     "weight": 0,
     "exploreUrl": ""
-  },
-  {
-    "bookSourceComment": "",
-    "bookSourceGroup": "🔰 一般 🔰,镜像,付费直读",
-    "bookSourceName": "🔰800小说⑧·镜像",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://m.800book.net",
-    "bookUrlPattern": "https://m.800book.net/\\d+/",
-    "customOrder": 1823,
-    "enabled": true,
-    "enabledCookieJar": true,
-    "enabledExplore": true,
-    "exploreUrl": "❀                       全 部 小 说                      ❀::\n玄幻奇幻::/shuku/0_1_0_{{page}}.html\n武侠仙侠::/shuku/0_2_0_{{page}}.html\n都市生活::/shuku/0_3_0_{{page}}.html\n历史军事::/shuku/0_4_0_{{page}}.html\n游戏竞技::/shuku/0_5_0_{{page}}.html\n科幻未来::/shuku/0_6_0_{{page}}.html\n恐怖悬疑::/shuku/0_7_0_{{page}}.html\n二次あ元::/shuku/0_8_0_{{page}}.html\n经典网文::/shuku/0_9_0_{{page}}.html\n古代言情::/shuku/0_10_0_{{page}}.html\n现代言情::/shuku/0_11_0_{{page}}.html\n幻想奇缘::/shuku/0_12_0_{{page}}.html\n青春校园::/shuku/0_13_0_{{page}}.html\n网络情缘::/shuku/0_14_0_{{page}}.html\n科幻空间::/shuku/0_15_0_{{page}}.html\n鬼怪灵异::/shuku/0_16_0_{{page}}.html\nN 次あ元::/shuku/0_17_0_{{page}}.html\n言情美文::/shuku/0_18_0_{{page}}.html\n\n❀                       排 行 榜 单                      ❀::\n总点击榜::/shuku/allvisit_0_0_{{page}}.html\n月点击榜::/shuku/monthvisit_0_0_{{page}}.html\n周点击榜::/shuku/weekvisit_0_0_{{page}}.html\n日点击榜::/shuku/dayvisit_0_0_{{page}}.html\n总推荐榜::/shuku/allvote_0_0_{{page}}.html\n月推荐榜::/shuku/monthvote_0_0_{{page}}.html\n周推荐榜::/shuku/weekvote_0_0_{{page}}.html\n日推荐榜::/shuku/dayvote_0_0_{{page}}.html\n总收藏榜::/shuku/goodnum_0_0_{{page}}.html\n总字数榜::/store/size_0_0_{{page}}.html\n最新入库::/shuku/postdate_0_0_{{page}}.html\n最近更新::/shuku/lastupdate_0_0_{{page}}.html\n新书榜单::/shuku/goodnew_0_0_{{page}}.html\n\n❀                       全 部 连 载                      ❀::\n玄幻奇幻::/shuku/0_1_1_{{page}}.html\n武侠仙侠::/shuku/0_2_1_{{page}}.html\n都市生活::/shuku/0_3_1_{{page}}.html\n历史军事::/shuku/0_4_1_{{page}}.html\n游戏竞技::/shuku/0_5_1_{{page}}.html\n科幻未来::/shuku/0_6_1_{{page}}.html\n恐怖悬疑::/shuku/0_7_1_{{page}}.html\n二次あ元::/shuku/0_8_1_{{page}}.html\n经典网文::/shuku/0_9_1_{{page}}.html\n古代言情::/shuku/0_10_1_{{page}}.html\n现代言情::/shuku/0_11_1_{{page}}.html\n幻想奇缘::/shuku/0_12_1_{{page}}.html\n青春校园::/shuku/0_13_1_{{page}}.html\n网络情缘::/shuku/0_14_1_{{page}}.html\n科幻空间::/shuku/0_15_1_{{page}}.html\n鬼怪灵异::/shuku/0_16_1_{{page}}.html\nN 次あ元::/shuku/0_17_1_{{page}}.html\n言情美文::/shuku/0_18_1_{{page}}.html\n\n❀                       全 部 完 结                      ❀::\n玄幻奇幻::/shuku/0_1_2_{{page}}.html\n武侠仙侠::/shuku/0_2_2_{{page}}.html\n都市生活::/shuku/0_3_2_{{page}}.html\n历史军事::/shuku/0_4_2_{{page}}.html\n游戏竞技::/shuku/0_5_2_{{page}}.html\n科幻未来::/shuku/0_6_2_{{page}}.html\n恐怖悬疑::/shuku/0_7_2_{{page}}.html\n二次あ元::/shuku/0_8_2_{{page}}.html\n经典网文::/shuku/0_9_2_{{page}}.html\n古代言情::/shuku/0_10_2_{{page}}.html\n现代言情::/shuku/0_11_2_{{page}}.html\n幻想奇缘::/shuku/0_12_2_{{page}}.html\n青春校园::/shuku/0_13_2_{{page}}.html\n网络情缘::/shuku/0_14_2_{{page}}.html\n科幻空间::/shuku/0_15_2_{{page}}.html\n鬼怪灵异::/shuku/0_16_2_{{page}}.html\nN 次あ元::/shuku/0_17_2_{{page}}.html\n言情美文::/shuku/0_18_2_{{page}}.html",
-    "header": "{\n\"Cookie\":\"Hm_lvt_7fcb840f05292022d7891ede141cc33d=1625028707\"\n}",
-    "lastUpdateTime": 0,
-    "loginUrl": "",
-    "respondTime": 65476,
-    "ruleBookInfo": {
-      "author": "id.info@tag.p.0@a@text",
-      "coverUrl": "id.fmimg@tag.img@src",
-      "intro": "id.intro@tag.p.0@text",
-      "kind": "id.info@tag.p.2@text##最后更新：",
-      "lastChapter": "id.info@tag.p.3@a@text##免费章节 |正文卷 |正文 |VIP章节 ",
-      "name": "id.info@h1@text##\\（.*|\\(.*|免费阅读|全文.*阅读|最新章节"
-    },
-    "ruleContent": {
-      "content": "@css:article.box_con@html",
-      "imageStyle": "full",
-      "nextContentUrl": "text.下一页@href"
-    },
-    "ruleExplore": {
-      "author": "tag.dd.1@text",
-      "bookList": "class.novelslist2@tag.dl",
-      "bookUrl": "tag.dd.0@tag.a.0@href",
-      "coverUrl": "tag.dt@tag.a@img@src",
-      "intro": "tag.dd.2@text",
-      "kind": "class.uptime@text",
-      "lastChapter": "tag.dd.3@tag.a@text",
-      "name": "tag.dd.0@tag.a.0@text"
-    },
-    "ruleSearch": {
-      "author": "class.book_other.0@tag.span.0@text",
-      "bookList": "@css:li",
-      "bookUrl": "@css:a@href",
-      "coverUrl": "tag.dt@tag.a@img@src",
-      "intro": "class.book_des@text",
-      "kind": "class.book_other.0@tag.span.2@text",
-      "lastChapter": "class.book_other.1@tag.a@text##免费章节 |正文卷 |正文 |VIP章节 ",
-      "name": "@css:a@text",
-      "wordCount": "class.book_other.0@tag.span.3@text"
-    },
-    "ruleToc": {
-      "chapterList": "@css:li a",
-      "chapterName": "text",
-      "chapterUrl": "href"
-    },
-    "searchUrl": "https://m.800book.net/search.html,{\r\n  \"method\": \"POST\",\r\n  \"body\": \"searchtype=all&searchkey={{key}}\"\n}",
-    "weight": 0
   },
   {
     "bookSourceGroup": "小说·全本 📚,付费直读",
@@ -24870,69 +24754,6 @@
     },
     "searchUrl": "/modules/article/search.php,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}&searchtype=all\"\n}",
     "weight": 0
-  },
-  {
-    "bookSourceComment": "",
-    "bookSourceGroup": "镜像,付费直读",
-    "bookSourceName": "🎃PO18文学🎃#19·镜像",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://po18f.com",
-    "customOrder": 5179,
-    "enabled": true,
-    "enabledCookieJar": false,
-    "enabledExplore": true,
-    "exploreUrl": "[{'title':'排  行','url':'','style':{layout_flexGrow: 1,layout_flexBasisPercent:1}},\n{'title':'最近更新','url':'/top/weekwords/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'最近入库','url':'/top/postdate/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总点击','url':'/top/allvisit/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'月点击','url':'/top/monthvisit/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'周点击','url':'/top/weekvisit/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'日点击','url':'/top/dayvisit/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总推荐','url':'/top/allvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'月推荐','url':'/top/monthvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'周推荐','url':'/top/weekvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'日推荐','url':'/top/dayvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总月票','url':'/top/allvipvote/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总鲜花','url':'/top/allflower/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'总鸡蛋','url':'/top/allegg/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'月勤更','url':'/top/monthwords/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'周勤更','url':'/top/weekwords/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'收藏榜','url':'/top/goodnum/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'编辑推荐','url':'/top/toptime/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'新书榜','url':'/top/newhot/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'分  类','url':'','style':{layout_flexGrow: 1,layout_flexBasisPercent:1}},\n{'title':'全  部','url':'/sort/0/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'玄幻武侠','url':'/sort/1/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'穿越重生','url':'/sort/2/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'架空历史','url':'/sort/3/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'现代都市','url':'/sort/4/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'言情精选','url':'/sort/5/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'网游竞技','url':'/sort/6/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'科幻悬疑','url':'/sort/7/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'综合精品','url':'/sort/8/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'耽美文','url':'/sort/9/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'全  本','url':'/quanben/{{page}}.html','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}},\n{'title':'','url':'','style':{layout_flexGrow: 1,layout_flexBasisPercent:0.25}}]",
-    "lastUpdateTime": 0,
-    "respondTime": 3674,
-    "ruleBookInfo": {
-      "author": "class.red.0@text",
-      "coverUrl": "img@src",
-      "intro": "class.bookintro@text",
-      "kind": "",
-      "lastChapter": "class.book chapterlist@dd.0@text",
-      "name": "class.booktitle@text",
-      "tocUrl": "h2@tag.a.0@href",
-      "wordCount": ""
-    },
-    "ruleContent": {
-      "content": "class.readcontent@html",
-      "nextContentUrl": "text.下一页@href",
-      "replaceRegex": "##↑返回顶部↑"
-    },
-    "ruleExplore": {
-      "author": "class.author.0@text",
-      "bookList": "class.bookinfo",
-      "bookUrl": "class.bookinfo@tag.a@href",
-      "coverUrl": "tag.a.0@href##.*/book/(\\d+)(\\d{3})/##http://img.po18f.com/image/$1/$1$2/$1$2s.jpg",
-      "intro": "class.update@text##\\简介：",
-      "kind": "",
-      "lastChapter": "class.cat@text##\\更新到：",
-      "name": "class.bookname@text",
-      "wordCount": ""
-    },
-    "ruleSearch": {
-      "author": "class.author.0@text",
-      "bookList": "class.bookinfo",
-      "bookUrl": "class.bookinfo@tag.a@href",
-      "checkKeyWord": "",
-      "coverUrl": "tag.a.0@href##.*/book/(\\d+)(\\d{3})/##http://img.po18f.com/image/$1/$1$2/$1$2s.jpg",
-      "intro": "class.update@textNodes##\\简介：",
-      "kind": "tag.td.4@text",
-      "lastChapter": "class.cat@text##\\更新到：",
-      "name": "class.bookname@text",
-      "wordCount": ""
-    },
-    "ruleToc": {
-      "chapterList": "id.list-chapterAll@a",
-      "chapterName": "text",
-      "chapterUrl": "href",
-      "nextTocUrl": "text.下一页@href"
-    },
-    "searchUrl": "/modules/article/search.php,{\n'charset':'utf-8',\n'method':'POST',\n'body':'searchkey={{key}}'\n}",
-    "weight": 0,
-    "bookUrlPattern": "",
-    "header": "",
-    "loginUrl": ""
   },
   {
     "bookSourceComment": "",
