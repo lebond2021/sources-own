@@ -14828,42 +14828,6 @@
     "bookSourceGroup": "瑟瑟,镜像,付费直读",
     "bookSourceName": "龙腾小说网🈲·镜像",
     "bookSourceType": 0,
-    "bookSourceUrl": "https://w9w4.qwe97.com",
-    "customOrder": 0,
-    "enabled": true,
-    "enabledCookieJar": true,
-    "enabledExplore": true,
-    "exploreUrl": "破处::https://w9w4.qwe97.com/?s=破处&paged={{page}}",
-    "lastUpdateTime": 0,
-    "respondTime": 11212,
-    "ruleBookInfo": {},
-    "ruleContent": {
-      "content": "@css:#content@html"
-    },
-    "ruleExplore": {},
-    "ruleSearch": {
-      "bookList": "@css:h2.entry-title",
-      "bookUrl": "@css:a@href",
-      "checkKeyWord": "破处",
-      "intro": "p@text",
-      "name": "@css:a@text"
-    },
-    "ruleToc": {
-      "chapterList": "@css:h2.entry-title a",
-      "chapterName": "text",
-      "chapterUrl": "href"
-    },
-    "searchUrl": "https://w9w4.qwe97.com/?s={{key}}&paged={{page}}",
-    "weight": 0,
-    "bookSourceComment": "",
-    "bookUrlPattern": "",
-    "header": "",
-    "loginUrl": ""
-  },
-  {
-    "bookSourceGroup": "瑟瑟,镜像,付费直读",
-    "bookSourceName": "龙腾小说网🈲·镜像",
-    "bookSourceType": 0,
     "bookSourceUrl": "https://w9w5.qwe97.com",
     "customOrder": 0,
     "enabled": true,
